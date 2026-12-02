@@ -1,6 +1,6 @@
 {
-  "timestamp": "2026-12-01T07:17:11.866Z",
-  "previousTimestamp": "2026-11-30T16:13:15.199Z",
+  "timestamp": "2026-12-02T08:15:32.550Z",
+  "previousTimestamp": "2026-12-01T07:17:11.866Z",
   "assets": [
     {
       "id": 571120789,
@@ -18,7 +18,7 @@
       "architecture": "aarch64",
       "kind": "installer",
       "downloads": 13,
-      "change": 1,
+      "change": 0,
       "counterReset": false,
       "missing": false
     },
@@ -38,7 +38,7 @@
       "architecture": "x86_64",
       "kind": "installer",
       "downloads": 6,
-      "change": 1,
+      "change": 0,
       "counterReset": false,
       "missing": false
     },

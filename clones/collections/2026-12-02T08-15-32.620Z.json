@@ -1,0 +1,77 @@
+{
+  "timestamp": "2026-12-02T08:15:32.620Z",
+  "status": "success",
+  "error": null,
+  "days": [
+    {
+      "date": "2026-11-18",
+      "clones": 2,
+      "uniqueCloners": 1
+    },
+    {
+      "date": "2026-11-19",
+      "clones": 28,
+      "uniqueCloners": 17
+    },
+    {
+      "date": "2026-11-20",
+      "clones": 11,
+      "uniqueCloners": 9
+    },
+    {
+      "date": "2026-11-21",
+      "clones": 25,
+      "uniqueCloners": 14
+    },
+    {
+      "date": "2026-11-22",
+      "clones": 25,
+      "uniqueCloners": 16
+    },
+    {
+      "date": "2026-11-23",
+      "clones": 30,
+      "uniqueCloners": 17
+    },
+    {
+      "date": "2026-11-24",
+      "clones": 14,
+      "uniqueCloners": 8
+    },
+    {
+      "date": "2026-11-25",
+      "clones": 24,
+      "uniqueCloners": 13
+    },
+    {
+      "date": "2026-11-26",
+      "clones": 14,
+      "uniqueCloners": 8
+    },
+    {
+      "date": "2026-11-27",
+      "clones": 11,
+      "uniqueCloners": 6
+    },
+    {
+      "date": "2026-11-28",
+      "clones": 30,
+      "uniqueCloners": 17
+    },
+    {
+      "date": "2026-11-29",
+      "clones": 6,
+      "uniqueCloners": 4
+    },
+    {
+      "date": "2026-11-30",
+      "clones": 9,
+      "uniqueCloners": 8
+    },
+    {
+      "date": "2026-12-01",
+      "clones": 6,
+      "uniqueCloners": 6
+    }
+  ]
+}
