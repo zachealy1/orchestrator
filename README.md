@@ -1,15 +1,15 @@
 # Orchestrator downloads
 
-Updated 2026-12-02T08:15:32.550Z. Previous snapshot: 2026-12-01T07:17:11.866Z.
+Updated 2026-12-03T12:53:47.468Z. Previous snapshot: 2026-12-02T08:15:32.550Z.
 
 Downloads are not unique users, installations or active users. Retries, CI verification and automation count. Asset IDs preserve removed/replaced asset history. Counter decreases are flagged in snapshots and never shown as negative downloads. Underlying GitHub counters are public; this report is public.
 
 | Version | Architecture | Asset | Downloads | Since previous snapshot |
 |---|---|---|---:|---:|
 | v0.2.0-beta.1 | aarch64 | installer | 5 | 0 |
-| v0.2.0-beta.2 | aarch64 | installer | 19 | 0 |
+| v0.2.0-beta.2 | aarch64 | installer | 20 | 1 |
 | v0.2.0-beta.2 | aarch64 | update | 4 | 0 |
-| v0.2.0-beta.2 | x86_64 | installer | 13 | 0 |
+| v0.2.0-beta.2 | x86_64 | installer | 14 | 1 |
 | v0.2.0-beta.2 | x86_64 | update | 4 | 0 |
 | v0.2.0-beta.3 | aarch64 | installer | 13 | 0 |
 | v0.2.0-beta.3 | aarch64 | update | 3 | 0 |
