@@ -3,10 +3,10 @@
   "repository": "zachealy1/orchestrator",
   "collectionStartedAt": "2026-09-08T18:31:03.080Z",
   "coverageStartedOn": "2026-08-26",
-  "updatedAt": "2026-12-04T19:27:04.884Z",
-  "lastSuccessfulCollectionAt": "2026-12-04T19:27:04.884Z",
+  "updatedAt": "2026-12-05T03:49:44.668Z",
+  "lastSuccessfulCollectionAt": "2026-12-05T03:49:44.668Z",
   "lastAttempt": {
-    "timestamp": "2026-12-04T19:27:04.884Z",
+    "timestamp": "2026-12-05T03:49:44.668Z",
     "status": "success",
     "error": null,
     "days": [
@@ -603,88 +603,94 @@
       "date": "2026-11-20",
       "clones": 11,
       "uniqueCloners": 9,
-      "lastObservedAt": "2026-12-04T19:27:04.884Z"
+      "lastObservedAt": "2026-12-05T03:49:44.668Z"
     },
     {
       "date": "2026-11-21",
       "clones": 25,
       "uniqueCloners": 14,
-      "lastObservedAt": "2026-12-04T19:27:04.884Z"
+      "lastObservedAt": "2026-12-05T03:49:44.668Z"
     },
     {
       "date": "2026-11-22",
       "clones": 25,
       "uniqueCloners": 16,
-      "lastObservedAt": "2026-12-04T19:27:04.884Z"
+      "lastObservedAt": "2026-12-05T03:49:44.668Z"
     },
     {
       "date": "2026-11-23",
       "clones": 30,
       "uniqueCloners": 17,
-      "lastObservedAt": "2026-12-04T19:27:04.884Z"
+      "lastObservedAt": "2026-12-05T03:49:44.668Z"
     },
     {
       "date": "2026-11-24",
       "clones": 14,
       "uniqueCloners": 8,
-      "lastObservedAt": "2026-12-04T19:27:04.884Z"
+      "lastObservedAt": "2026-12-05T03:49:44.668Z"
     },
     {
       "date": "2026-11-25",
       "clones": 24,
       "uniqueCloners": 13,
-      "lastObservedAt": "2026-12-04T19:27:04.884Z"
+      "lastObservedAt": "2026-12-05T03:49:44.668Z"
     },
     {
       "date": "2026-11-26",
       "clones": 14,
       "uniqueCloners": 8,
-      "lastObservedAt": "2026-12-04T19:27:04.884Z"
+      "lastObservedAt": "2026-12-05T03:49:44.668Z"
     },
     {
       "date": "2026-11-27",
       "clones": 11,
       "uniqueCloners": 6,
-      "lastObservedAt": "2026-12-04T19:27:04.884Z"
+      "lastObservedAt": "2026-12-05T03:49:44.668Z"
     },
     {
       "date": "2026-11-28",
       "clones": 30,
       "uniqueCloners": 17,
-      "lastObservedAt": "2026-12-04T19:27:04.884Z"
+      "lastObservedAt": "2026-12-05T03:49:44.668Z"
     },
     {
       "date": "2026-11-29",
       "clones": 6,
       "uniqueCloners": 4,
-      "lastObservedAt": "2026-12-04T19:27:04.884Z"
+      "lastObservedAt": "2026-12-05T03:49:44.668Z"
     },
     {
       "date": "2026-11-30",
       "clones": 9,
       "uniqueCloners": 8,
-      "lastObservedAt": "2026-12-04T19:27:04.884Z"
+      "lastObservedAt": "2026-12-05T03:49:44.668Z"
     },
     {
       "date": "2026-12-01",
       "clones": 6,
       "uniqueCloners": 6,
-      "lastObservedAt": "2026-12-04T19:27:04.884Z"
+      "lastObservedAt": "2026-12-05T03:49:44.668Z"
     },
     {
       "date": "2026-12-02",
       "clones": 17,
       "uniqueCloners": 12,
-      "lastObservedAt": "2026-12-04T19:27:04.884Z"
+      "lastObservedAt": "2026-12-05T03:49:44.668Z"
     },
     {
       "date": "2026-12-03",
       "clones": 10,
       "uniqueCloners": 9,
-      "lastObservedAt": "2026-12-04T19:27:04.884Z"
+      "lastObservedAt": "2026-12-05T03:49:44.668Z"
     },
     {
       "date": "2026-12-04",
+      "clones": null,
+      "uniqueCloners": null,
+      "lastObservedAt": null
+    },
+    {
+      "date": "2026-12-05",
       "clones": null,
       "uniqueCloners": null,
       "lastObservedAt": null
