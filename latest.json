@@ -1,6 +1,6 @@
 {
-  "timestamp": "2026-12-05T22:50:42.346Z",
-  "previousTimestamp": "2026-12-05T13:45:53.654Z",
+  "timestamp": "2026-12-06T13:57:18.731Z",
+  "previousTimestamp": "2026-12-05T22:50:42.346Z",
   "assets": [
     {
       "id": 571120789,
@@ -18,7 +18,7 @@
       "architecture": "aarch64",
       "kind": "installer",
       "downloads": 19,
-      "change": 2,
+      "change": 0,
       "counterReset": false,
       "missing": false
     },
@@ -37,8 +37,8 @@
       "version": "v0.2.0-beta.3",
       "architecture": "x86_64",
       "kind": "installer",
-      "downloads": 8,
-      "change": 0,
+      "downloads": 9,
+      "change": 1,
       "counterReset": false,
       "missing": false
     },
@@ -57,8 +57,8 @@
       "version": "v0.2.0-beta.2",
       "architecture": "aarch64",
       "kind": "installer",
-      "downloads": 20,
-      "change": 0,
+      "downloads": 21,
+      "change": 1,
       "counterReset": false,
       "missing": false
     },
@@ -77,8 +77,8 @@
       "version": "v0.2.0-beta.2",
       "architecture": "x86_64",
       "kind": "installer",
-      "downloads": 14,
-      "change": 0,
+      "downloads": 15,
+      "change": 1,
       "counterReset": false,
       "missing": false
     },
