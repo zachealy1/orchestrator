@@ -1,6 +1,6 @@
 # Orchestrator downloads
 
-Updated 2026-12-22T12:06:45.771Z. Previous snapshot: 2026-12-21T23:15:22.433Z.
+Updated 2026-12-22T21:40:51.129Z. Previous snapshot: 2026-12-22T12:06:45.771Z.
 
 Downloads are not unique users, installations or active users. Retries, CI verification and automation count. Asset IDs preserve removed/replaced asset history. Counter decreases are flagged in snapshots and never shown as negative downloads. Underlying GitHub counters are public; this report is public.
 
