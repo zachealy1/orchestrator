@@ -1,6 +1,6 @@
 {
-  "timestamp": "2026-12-24T11:57:07.199Z",
-  "previousTimestamp": "2026-12-24T02:55:27.103Z",
+  "timestamp": "2026-12-24T21:33:04.573Z",
+  "previousTimestamp": "2026-12-24T11:57:07.199Z",
   "assets": [
     {
       "id": 571120789,
@@ -27,8 +27,8 @@
       "version": "v0.2.0-beta.3",
       "architecture": "x86_64",
       "kind": "update",
-      "downloads": 3,
-      "change": 0,
+      "downloads": 4,
+      "change": 1,
       "counterReset": false,
       "missing": false
     },
