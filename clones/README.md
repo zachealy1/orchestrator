@@ -5,7 +5,7 @@ Collection succeeded.
 Latest UTC date returned by GitHub: **2026-12-26**. Expected through: **2026-12-26**.
 
 
-Last attempt: 2026-12-27T11:27:08.851Z. Last valid API response: 2026-12-27T11:27:08.851Z (this may contain delayed data).
+Last attempt: 2026-12-27T21:01:16.504Z. Last valid API response: 2026-12-27T21:01:16.504Z (this may contain delayed data).
 Collection began 2026-09-08T18:31:03.080Z; retained daily coverage begins 2026-08-26, including the initial available backfill.
 All dates use UTC. This static report is current only through its last attempt; check the workflow if that timestamp stops advancing.
 
