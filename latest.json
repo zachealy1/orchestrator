@@ -1,6 +1,6 @@
 {
-  "timestamp": "2027-01-02T02:55:40.784Z",
-  "previousTimestamp": "2027-01-01T22:27:17.758Z",
+  "timestamp": "2027-01-02T11:46:19.954Z",
+  "previousTimestamp": "2027-01-02T02:55:40.784Z",
   "assets": [
     {
       "id": 571120789,
@@ -17,8 +17,8 @@
       "version": "v0.2.0-beta.3",
       "architecture": "aarch64",
       "kind": "installer",
-      "downloads": 21,
-      "change": 0,
+      "downloads": 22,
+      "change": 1,
       "counterReset": false,
       "missing": false
     },

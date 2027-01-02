@@ -1,18 +1,17 @@
 # Orchestrator clone history
 
-**Collection incomplete: GitHub traffic is delayed.** The API request succeeded, but current clone counts are unavailable. The workflow reports this as a failure and will retry on its next scheduled run.
+Collection succeeded.
 
-Latest UTC date returned by GitHub: **2026-12-31**. Expected through: **2027-01-01**.
-Saved observations are retained; missing recent dates remain gaps until GitHub supplies them.
+Latest UTC date returned by GitHub: **2027-01-01**. Expected through: **2027-01-01**.
 
 
-Last attempt: 2027-01-02T02:55:40.837Z. Last valid API response: 2027-01-02T02:55:40.837Z (this may contain delayed data).
+Last attempt: 2027-01-02T11:46:20.086Z. Last valid API response: 2027-01-02T11:46:20.086Z (this may contain delayed data).
 Collection began 2026-09-08T18:31:03.080Z; retained daily coverage begins 2026-08-26, including the initial available backfill.
 All dates use UTC. This static report is current only through its last attempt; check the workflow if that timestamp stops advancing.
 
 ## Observed totals
 
-**3342 observed clones** across the retained history. Missing days: **2**. Partial days: **0**.
+**3377 observed clones** across the retained history. Missing days: **1**. Partial days: **0**.
 This total is incomplete: missing and partial days are not assumed to be zero.
 
 These are repository clone operations, not downloads, installations, unique people or active users. Daily unique cloners are not summed across dates. No cloner identities or application-user telemetry are collected. These aggregate reports are public.
@@ -28,14 +27,14 @@ Totals cover recorded days only, not necessarily an entire calendar month.
 | 2026-10 | 869 | 31 | 0 | 0 |
 | 2026-11 | 497 | 30 | 0 | 0 |
 | 2026-12 | 622 | 31 | 0 | 0 |
-| 2027-01 | — | 0 | 2 | 0 |
+| 2027-01 | 35 | 1 | 1 | 0 |
 
 ## Daily activity (latest 30 days)
 
 | UTC date | Clones | Unique cloners | Status |
 |---|---:|---:|---|
 | 2027-01-02 | — | — | gap |
-| 2027-01-01 | — | — | gap |
+| 2027-01-01 | 35 | 21 | reported |
 | 2026-12-31 | 29 | 18 | reported |
 | 2026-12-30 | 11 | 7 | reported |
 | 2026-12-29 | 36 | 22 | reported |
